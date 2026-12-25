@@ -23,7 +23,7 @@
 - **zillow-data-entry-automator** — Python automation with BeautifulSoup and Selenium
 
 ## Currently
-- MSc in Artificial Intelligence at Aston University
+- MSc in Artificial Intelligence at Adama Science and Technology University (ASTU)
 - Researching Amharic multi-label emotion-intensity prediction
 - Open to full-stack, AI annotation, and NLP opportunities
 
