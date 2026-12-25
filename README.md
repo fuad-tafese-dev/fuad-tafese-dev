@@ -1,26 +1,33 @@
-# Hi, I'm fuad-tafese-dev 👋
+# Hi, I'm Fuad Tafese 👋
 
-## 🚀 About Me
-I'm a full-stack web developer with expertise in **React, Node.js, MongoDB, MySQL, Python**. I love building scalable web applications and learning new technologies.
+**Full-Stack Developer & MSc Artificial Intelligence student** based in Adama, Ethiopia. I build scalable web applications and work on AI model training, data annotation, and Amharic NLP.
 
-## 🛠 Tech Stack
-- **Frontend:** React, Next.js, Bootstrap,
-- **Backend:** Node.js, Express,
-- **Databases:** MongoDB, MySQL
-- **Other:** Git, GitHub
+## What I do
+- Build full-stack web apps with React, Next.js, Node.js, and Express
+- Design APIs and databases with MySQL and MongoDB
+- Train and evaluate AI models, including Amharic language data annotation
+- Automate workflows with Python and Selenium
 
-- 🌱 Currently learning Next.js and AWS
+## Tech stack
+- **Frontend:** React, Next.js, JavaScript, HTML, CSS, Bootstrap
+- **Backend:** Node.js, Express, REST APIs
+- **Databases:** MySQL, MongoDB
+- **AI & data:** Python, data annotation, AI model training, Amharic NLP
+- **Tools:** Git, GitHub, Selenium
 
-## 🌟 complited Projects
-🔹 [Evangadi-QA-Platform] 
-🔹 [AbeGarageApp] 
+## Featured projects
+- **AbeGarageApp** — full-stack garage management application
+- **Evangadi Q&A Platform** — question-and-answer web platform
+- **flight_deals_tracker-full** — Python flight-deals tracker with API integration and SMS/email alerts
+- **stock-news-alert** — stock news alerter combining market data with news context
+- **zillow-data-entry-automator** — Python automation with BeautifulSoup and Selenium
 
-## 🌟 Featured Projects
-🔹 [] 
-🔹 [] 
+## Currently
+- MSc in Artificial Intelligence at Aston University
+- Researching Amharic multi-label emotion-intensity prediction
+- Open to full-stack, AI annotation, and NLP opportunities
 
-## 📫 Contact Me
-- LinkedIn: []
+## Connect
+- LinkedIn: https://www.linkedin.com/in/fuadtafese-dev
+- Telegram: https://t.me/fuad113
 - Email: fuadtafese.dev@gmail.com
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=fuad-tafese-dev&show_icons=true&theme=radical)
